@@ -7,7 +7,7 @@ from pydantic import BaseModel, model_validator, Field
 
 AOC_MAX_DAYS = 25
 AOC_LOWEST_YEAR = 2015
-AOC_HIGHEST_YEAR = 2025
+AOC_HIGHEST_YEAR = 2026
 AOC_PARTS_AMOUNT = 2
 
 
