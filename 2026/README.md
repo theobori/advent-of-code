@@ -1,13 +1,13 @@
 # My Advent Of Code statistics for 2026
 
-I completed it **25.00% (6/24)**, here's a table showing my problem-solving statistics for the year 2026.
+I completed it **33.33% (8/24)**, here's a table showing my problem-solving statistics for the year 2026.
 
 | Day | First part | Second part |
 | - | - | - |
 | **1** | Yes | Yes |
 | **2** | Yes | Yes |
 | **3** | Yes | Yes |
-| **4** | No | No |
+| **4** | Yes | Yes |
 | **5** | No | No |
 | **6** | No | No |
 | **7** | No | No |
