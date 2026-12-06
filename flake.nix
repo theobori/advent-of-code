@@ -34,6 +34,7 @@
                 # Keep in this order
                 pypy
                 python3
+                graphviz-nox
               ]
               ++ (with pkgs.python3Packages; [
                 pip
