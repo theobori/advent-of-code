@@ -7,9 +7,6 @@ from collections import deque
 with os.fdopen(0) as f:
     buttons = [button[1:-1] for button in f.read().strip().split()]
 
-n = len(buttons)
-funcs = [None] * n
-
 
 def press_button(x, button):
     ans = None
